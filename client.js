@@ -4,7 +4,7 @@
 // Set WS_URL to your Railway deploy, e.g. "wss://your-app.up.railway.app"
 // (Railway serves https/wss automatically on its generated domain — use wss://, not ws://)
 
-const WS_URL = "wss://your-app.up.railway.app";
+const WS_URL = "wss://ngh-production.up.railway.app";
 
 let socket;
 let reconnectDelay = 1000; // backs off up to 30s on repeated failures
